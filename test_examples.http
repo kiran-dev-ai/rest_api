@@ -1,0 +1,28 @@
+### Example HTTP requests (use VS Code REST Client extension or Postman)
+# Create
+POST http://localhost:3000/api/users
+Content-Type: application/json
+
+{
+  "name": "Kiran Example",
+  "email": "kiran@example.com",
+  "age": 21,
+  "position": "Student"
+}
+
+### Get all
+GET http://localhost:3000/api/users
+
+### Get by id
+GET http://localhost:3000/api/users/{{id_here}}
+
+### Update
+PUT http://localhost:3000/api/users/{{id_here}}
+Content-Type: application/json
+
+{
+  "position": "Intern"
+}
+
+### Delete
+DELETE http://localhost:3000/api/users/{{id_here}}
